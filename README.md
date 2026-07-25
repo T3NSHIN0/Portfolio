@@ -13,6 +13,5 @@ I had learned about the named colors, the HSL color model, the RGB color model, 
 #### Conference Form (Completed on July 20th, 2026)
 Continuing with my lessons on pseudo-classes and pseudo-elements, I created a professional-looking survey form. It has various input types and validation requirements.
 
-#### Registration Form (Completed on July 24th, 2026) / Feature Selection (Upcoming)
-I will be learning more about styling forms and the best practices for it.
-
+#### Contact Form and Registration Form (Completed on July 24th, 2026) / Feature Selection and Game Settings (Upcoming)
+As I learned about the best practices for styling forms, I made sure my forms appear presentable, professional, and accessibile to all. 
