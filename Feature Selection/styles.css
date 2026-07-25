@@ -1,0 +1,123 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+
+h1 {
+    padding-bottom: 30px;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 600px;
+    justify-content: center;
+}
+
+.card-container > * {
+    flex: 1 1 180px;
+}
+
+.card {
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Character */
+.character:hover {
+    border-color: #f1be32;
+    box-shadow: 0 4px 12px rgba(255, 201, 53, 0.6);
+}
+
+.character input[type="checkbox"]:checked {
+    background-color: #f1be32;
+    border-color: #f1be32;
+}
+
+/* Primaries */
+.primary:hover {
+    border-color: #32f14b;
+    box-shadow: 0 4px 12px rgba(60, 255, 53, 0.6);
+}
+
+.primary input[type="checkbox"]:checked {
+    background-color: #32f14b;
+    border-color: #32f14b;
+}
+
+/* Secondaries */
+.secondary:hover {
+    border-color: #327ef1;
+    box-shadow: 0 4px 12px rgba(53, 134, 255, 0.6);
+}
+
+.secondary input[type="checkbox"]:checked {
+    background-color: #327ef1;
+    border-color: #327ef1;
+}
+
+/* Melee */
+.melee:hover {
+    border-color: #f18832;
+    box-shadow: 0 4px 12px rgba(255, 134, 53, 0.6);
+}
+
+.melee input[type="checkbox"]:checked {
+    background-color: #f18832;
+    border-color: #f18832;
+}
+
+/* Companion */
+.companion:hover {
+    border-color: #f13232;
+    box-shadow: 0 4px 12px rgba(255, 53, 53, 0.6);
+}
+
+.companion input[type="checkbox"]:checked {
+    background-color: #f13232;
+    border-color: #f13232;
+}
+
+.card input[type="checkbox"] {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.card input[type="checkbox"]:checked::after {
+    content: "✓";
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    line-height: 20px;
+}
+
+.card h4 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+}
+
+@media (max-width: 600px) {
+    body {
+        height: auto;
+    }
+}
