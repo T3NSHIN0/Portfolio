@@ -18,3 +18,6 @@ As I learned about the best practices for styling forms, I made sure my forms ap
 
 #### Confidential Page (Completed on July 27th, 2026)
 Having learned about the box model, I learned about various selectors such as `transform:` and `filter:` to stylize certain aspects of my page. 
+
+#### Pricing Plans (Completed on July 30th, 2026)
+After learning about flexbox, I have utilized what I have learned and created a fan-made interpretation of a potential subscription model for the game Warframe. I centered my elements, gave them each a distinct color to represent each tier, clearly labeled the benefits and missing benefits, and a few others.
