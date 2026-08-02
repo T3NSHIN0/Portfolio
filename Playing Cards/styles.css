@@ -1,0 +1,78 @@
+body {
+    background-color: rgb(175, 175, 175);
+    min-height: 100vh;
+    font-family: Tahoma, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin: 50px;
+}
+
+.red {
+    color: red;
+}
+
+.flipped {
+    transform: rotate(180deg);
+}
+
+#playing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px gray;
+    min-width: 250px;
+    max-width: 250px;
+    height: 350px;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 8px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.card:hover { 
+    transition: transform 0.3s ease;
+    box-shadow: 0 0 16px rgb(80, 80, 80);
+    transform: scale(1.05);
+}
+
+.top {
+    align-self: flex-start;
+}
+
+.middle {
+    align-self: center;
+    display: flex;
+    font-size: 50px;
+    flex-direction: column;
+}
+
+.bottom {
+    align-self: flex-end;
+}
+
+.middle-section,
+.middle-section-center,
+.letter-center {
+    display: flex;
+    justify-content: center;
+}
+
+.middle-section {
+    gap: 40px;
+}
+
+.letter-center {
+    font-size: 200px;
+}
