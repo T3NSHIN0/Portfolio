@@ -21,3 +21,6 @@ Having learned about the box model, I learned about various selectors such as `t
 
 #### Pricing Plans (Completed on July 30th, 2026)
 After learning about flexbox, I have utilized what I have learned and created a fan-made interpretation of a potential subscription model for the game Warframe. I centered my elements, gave them each a distinct color to represent each tier, clearly labeled the benefits and missing benefits, and a few others.
+
+#### Playing Cards (Completed on August 2nd, 2026)
+Upon learning the various properties of flexbox, I decided to put myself to the test and try to make a set of playing cards with all 52 cards and their respective 4 suits. Upon getting the structure of the first suit, I decided to copy and paste it three times for the rest of the suits to save myself time. I was unable to put an image on J, Q, and K cards since I couldn't find any online that just had the face-image, so I improvised and instead used their respective letters. I also included a hover effect over each card to add some sort of user interaction. 
