@@ -14,7 +14,7 @@ Continuing with my lessons on pseudo-classes and pseudo-elements, I created a pr
 I had learned about the named colors, the HSL color model, the RGB color model, Hex codes, and gradients. I used all three to create markers of specific colors. 
 
 #### Contact Form and Registration Form (Completed on July 24th, 2026) / Feature Selection (July 25th, 2026)
-As I learned about the best practices for styling forms, I made sure my forms appear presentable, professional, and accessibile to all. 
+As I learned about the best practices for styling forms, I made sure my forms appear presentable, professional, and accessible to all. 
 
 #### Confidential Page (Completed on July 27th, 2026)
 Having learned about the box model, I learned about various selectors such as `transform:` and `filter:` to stylize certain aspects of my page. 
